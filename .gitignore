@@ -1,0 +1,14 @@
+# Trained model objects - far too large for git (51 MB + 21 MB + 19 MB ...)
+*.rds
+
+# Figures and the self-contained report are rebuilt by the scripts; the published
+# copies live in docs/ and are committed there.
+outputs/*.png
+outputs/*.html
+outputs/19b_lime_widget_files/
+scored_reviews.csv
+
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store

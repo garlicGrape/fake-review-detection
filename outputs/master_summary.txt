@@ -1,0 +1,54 @@
+MASTER MODEL COMPARISON
+============================================================ 
+
+                Model              Features   n Accuracy  AccLower  AccUpper
+   Neural net, bagged        LSA only (180) 180 0.921875 0.8868312 0.9488054
+           Neural net        LSA only (180) 180 0.915625 0.8796130 0.9436606
+   Neural net, bagged GloVe+LSA+style (295) 295 0.896875 0.8582282 0.9279440
+           Neural net GloVe+LSA+style (295) 295 0.890625 0.8511777 0.9226243
+ Elastic-net logistic GloVe+LSA+style (295) 295 0.890625 0.8511777 0.9226243
+        Random forest GloVe+LSA+style (295) 295 0.828125 0.7822347 0.8678172
+   Kappa       AUC Sensitivity Specificity Precision        F1
+ 0.84375 0.9726562     0.90000     0.94375 0.9411765 0.9201278
+ 0.83125 0.9714453     0.90000     0.93125 0.9290323 0.9142857
+ 0.79375 0.9558594     0.91250     0.88125 0.8848485 0.8984615
+ 0.78125 0.9520703     0.90625     0.87500 0.8787879 0.8923077
+ 0.78125 0.9627734     0.86250     0.91875 0.9139073 0.8874598
+ 0.65625 0.9123437     0.83125     0.82500 0.8260870 0.8286604
+                                        Label
+          Neural net, bagged — LSA only (180)
+                  Neural net — LSA only (180)
+   Neural net, bagged — GloVe+LSA+style (295)
+           Neural net — GloVe+LSA+style (295)
+ Elastic-net logistic — GloVe+LSA+style (295)
+        Random forest — GloVe+LSA+style (295)
+
+
+LSA-only bagged net:
+Confusion Matrix and Statistics
+
+           Reference
+Prediction  deceptive truthful
+  deceptive       144        9
+  truthful         16      151
+                                          
+               Accuracy : 0.9219          
+                 95% CI : (0.8868, 0.9488)
+    No Information Rate : 0.5             
+    P-Value [Acc > NIR] : <2e-16          
+                                          
+                  Kappa : 0.8438          
+                                          
+ Mcnemar's Test P-Value : 0.2301          
+                                          
+            Sensitivity : 0.9000          
+            Specificity : 0.9437          
+         Pos Pred Value : 0.9412          
+         Neg Pred Value : 0.9042          
+             Prevalence : 0.5000          
+         Detection Rate : 0.4500          
+   Detection Prevalence : 0.4781          
+      Balanced Accuracy : 0.9219          
+                                          
+       'Positive' Class : deceptive       
+                                          

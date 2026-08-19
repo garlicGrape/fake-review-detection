@@ -1,0 +1,5 @@
+"Representation","n_features","Accuracy","AUC"
+"LSA only",180,0.909375,0.970898437499999
+"GloVe only",100,0.76875,0.8374609375
+"LSA + GloVe",280,0.88125,0.954843749999999
+"Full (GloVe + LSA + style)",295,0.890625,0.954570312499999

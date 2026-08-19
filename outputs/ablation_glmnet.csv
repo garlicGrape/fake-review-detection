@@ -1,0 +1,8 @@
+"Representation","n_features","Accuracy","AUC"
+"Bag-of-words TF-IDF (the old way)",14415,0.85625,0.93921875
+"GloVe embeddings only",100,0.8,0.855546875
+"Stylometric only",15,0.7875,0.8641796875
+"LSA only",180,0.921875,0.968593749999998
+"LSA + stylometric",195,0.915625,0.968789062499998
+"LSA + GloVe",280,0.890625,0.962148437499999
+"Full (GloVe + LSA + style)",295,0.89375,0.963710937499998

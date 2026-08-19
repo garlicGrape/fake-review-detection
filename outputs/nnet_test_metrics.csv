@@ -1,0 +1,2 @@
+"Model","Accuracy","AccLower","AccUpper","Kappa","AUC","Sensitivity","Specificity","Precision","Recall","F1","BalancedAccuracy"
+"Neural Network",0.890625,0.851177687093061,0.922624345533787,0.78125,0.952070312499999,0.90625,0.875,0.878787878787879,0.90625,0.892307692307692,0.890625
